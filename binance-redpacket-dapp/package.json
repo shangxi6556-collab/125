@@ -1,0 +1,16 @@
+{
+  "name": "binance-redpacket-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build",
+    "start": "cd frontend && npm run preview",
+    "deploy:bsc": "npx hardhat run scripts/deploy.js --network bsc",
+    "deploy:testnet": "npx hardhat run scripts/deploy.js --network bscTestnet"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5"
+  }
+}
